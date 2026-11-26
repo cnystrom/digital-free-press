@@ -7,6 +7,8 @@ Foundation (UCF).
 
 Chris Nystrom edited the magazine under the name **Max Cray**.
 
+Most of the code in Digital Free Press was written by James (J.R.) McConnell, Chris Nystrom’s co-author on [Executor](https://github.com/cnystrom/executor), under the pen names **GodNet Raider**, **The BBC** and **The Joker**. The table credits each listing to the byline exactly as it appears in the issue.
+
 The five issues are public in the textfiles archive. This repo holds
 only the extracted listings, not copies of the issues themselves:
 
