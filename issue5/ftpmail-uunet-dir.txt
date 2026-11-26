@@ -1,0 +1,3 @@
+        connect ftp.uu.net
+        dir
+        quit

@@ -1,0 +1,5 @@
+	reply underg.ucf.org!rr
+	connect ftp.foobar.org
+	chdir /pub/G-Files/Hacking4$
+	get Internet-Mail-Dialouts
+	quit

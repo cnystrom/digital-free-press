@@ -1,0 +1,6 @@
+# Keep extracted 1992 listings as CRLF. Do not convert.
+issue1/** -text
+issue2/** -text
+issue3/** -text
+issue4/** -text
+issue5/** -text

@@ -1,0 +1,6 @@
+        connect
+        binary
+        uuencode
+        chdir /pub/GNU
+        get emacs-18.58.tar.Z
+        quit

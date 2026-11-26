@@ -1,0 +1,6 @@
+   # Simple line.
+   uunet Any ACU 19200 1-900-468-7727 in:--in:--in: uucp
+   #
+   # Set up for a Telebit.
+   uunet Any cua0 19200 cua0 "" ATX0S50=255S111=30DT19004687727\r CONNECT ""
+       login: uucp
